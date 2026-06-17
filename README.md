@@ -1,4 +1,4 @@
-# w-popularity-parser-instagram
+# instagram-auto
 
 `instagram` parser for [w_popularity](https://github.com/suenot/w-popularity).
 
@@ -39,7 +39,7 @@ blocks media listings for guests.
 ## Usage
 
 ```go
-import parser "github.com/suenot/w-popularity-parser-instagram"
+import parser "github.com/suenot/instagram-auto"
 
 p := parser.New(parser.Config{
     HTTPTimeout: 15 * time.Second,
